@@ -1,0 +1,135 @@
+/* Dark Theme */
+QWidget {
+    font-family: "Segoe UI", "Microsoft YaHei", sans-serif;
+    font-size: 16px;
+    color: #e0e0e0;
+    background-color: #2d2d2d;
+}
+
+QMainWindow {
+    background-color: #2d2d2d;
+}
+
+QGroupBox {
+    font-weight: bold;
+    font-size: 18px;
+    border: 1px solid #4d4d4d;
+    border-radius: 6px;
+    margin-top: 14px;
+    background-color: #363636;
+    padding-top: 12px;
+}
+
+QGroupBox::title {
+    subcontrol-origin: margin;
+    subcontrol-position: top left;
+    padding: 0 5px;
+    left: 10px;
+    color: #4da6ff;
+}
+
+QLineEdit, QTextEdit, QPlainTextEdit {
+    border: 1px solid #555555;
+    border-radius: 4px;
+    padding: 6px;
+    background-color: #1e1e1e;
+    color: #e0e0e0;
+    selection-background-color: #4da6ff;
+}
+
+QLineEdit:focus, QTextEdit:focus, QPlainTextEdit:focus {
+    border: 1px solid #4da6ff;
+}
+
+QPushButton {
+    background-color: #3e3e3e;
+    border: 1px solid #555555;
+    border-radius: 4px;
+    padding: 6px 12px;
+    color: #e0e0e0;
+}
+
+QPushButton:hover {
+    background-color: #4e4e4e;
+}
+
+QPushButton:pressed {
+    background-color: #2e2e2e;
+}
+
+QPushButton#PrimaryButton {
+    background-color: #0069d9;
+    color: white;
+    border: 1px solid #0056b3;
+    font-weight: bold;
+}
+
+QPushButton#PrimaryButton:hover {
+    background-color: #007bff;
+}
+
+QPushButton#PrimaryButton:pressed {
+    background-color: #0056b3;
+}
+
+QComboBox {
+    border: 1px solid #555555;
+    border-radius: 4px;
+    padding: 4px;
+    background-color: #3e3e3e;
+    color: #e0e0e0;
+}
+
+QScrollBar:vertical {
+    border: none;
+    background: #2d2d2d;
+    width: 10px;
+    margin: 0px;
+}
+
+QScrollBar::handle:vertical {
+    background: #555555;
+    min-height: 20px;
+    border-radius: 5px;
+}
+
+QScrollBar::add-line:vertical, QScrollBar::sub-line:vertical {
+    height: 0px;
+}
+
+QMenuBar {
+    background-color: #363636;
+    border-bottom: 1px solid #4d4d4d;
+}
+
+QMenuBar::item {
+    spacing: 3px;
+    padding: 6px 10px;
+    background: transparent;
+    border-radius: 4px;
+    color: #e0e0e0;
+}
+
+QMenuBar::item:selected {
+    background-color: #4e4e4e;
+}
+
+QMenu {
+    background-color: #363636;
+    border: 1px solid #4d4d4d;
+    color: #e0e0e0;
+}
+
+QMenu::item {
+    padding: 6px 24px;
+}
+
+QMenu::item:selected {
+    background-color: #0069d9;
+    color: white;
+}
+
+QSplitter::handle {
+    background-color: #4d4d4d;
+}
+
